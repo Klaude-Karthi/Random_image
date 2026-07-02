@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Random Picture</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: white;
+    }
+    img {
+      max-width: 90vw;
+      max-height: 90vh;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.4);
+    }
+  </style>
+</head>
+<body>
+  <img id="photo" alt="Random picture" />
+
+  <script>
+    const images = [
+      "images/pic1.jpg",
+      "images/pic2.jpg",
+      "images/pic3.jpg"
+    ];
+
+    const chosen = images[Math.floor(Math.random() * images.length)];
+    document.getElementById("photo").src = chosen;
+  </script>
+</body>
+</html>
